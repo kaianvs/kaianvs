@@ -1,146 +1,61 @@
-# 👨‍💻🧠 Kaian Vasconcelos
+<div align="center">
 
-**`Desenvolvedor Fullstack`**
+<img src="assets/jarvis-header 1-1.svg" width="100%" alt="Kaian Vasconcelos — interface futurista de desenvolvedor" />
 
-Me chamo Kaian Vasconcelos, tenho 21 anos e sou natural do Ceará. Atualmente, estou cursando Ciências da Computaçã na Universidade Estadual Vale do Acaraú. Sou apaixonado por tecnologia e pelo poder do desenvolvimento Frontend em criar interfaces que conectam pessoas e ideias.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=6C3CFF&center=true&vCenter=true&width=435&height=40&lines=Hello+World!;Seja+bem+vindo%28a%29+ao+meu+perfil!" alt="Apresentação animada de Kaian Vasconcelos" />
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaian-vasconcelos-655700180/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/okaianvs/)
--------
-
-### 🤖 Linguagens e Tecnologias
-
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="SASS" 
-    title="SASS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Webpack" 
-    title="Webpack"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webpack/webpack-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Vite" 
-    title="Vite"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vite/vite-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Webpack" 
-    title="Webpack"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Webpack" 
-    title="Webpack"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Webpack" 
-    title="Webpack"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rubyonrails/ruby-on-rails-original.svg" 
-/>
-
-<br/>
-<br/>
-
-### 📊 Estatísticas
-
-<p >
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="170" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=kaianvs&show_icons=true&theme=dark&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="170" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaianvs&theme=dark&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
-</p>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<div> 
-    <q style = "font-size: 20px">Na adversidade, uns desistem, enquanto outros batem recordes.</q> <p style = "font-size: 18px; font-weight: bold">Ayrton Senna</p>
 </div>
+
+
+## Sobre mim
+
+Sou apaixonado por tecnologia e por criar interfaces que conectam pessoas e ideias.
+
+```yaml
+# ━━━ KAIAN.SYS ━━━ perfil carregado ━━━
+identidade:  Kaian Vasconcelos
+função:      Desenvolvedor Fullstack
+origem:      Ceará, Brasil
+formação:    Ciência da Computação
+base:        Universidade Estadual Vale do Acaraú
+
+módulos:     [React, React Native, TypeScript, C#, .NET, PostgreSQL]
+missão:      "Criar sistemas funcionais e de alta performance"
+status:      online
+# ━━━ aguardando próxima conexão ━━━
+```
+
+## Tecnologias e ferramentas
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,html,css,typescript,react,cs,dotnet,docker,figma,git,gitlab,linux" alt="Icones das tecnologias" height="48" />
+</p>
+
+## Minha atividade no GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kaianvs&show_icons=true&hide_rank=true&hide=contribs&line_height=29&custom_title=Estat%C3%ADsticas&bg_color=0C002D&title_color=A181FF&text_color=F0F9FF&icon_color=38BDF8&border_color=6C3CFF&border_radius=12&locale=pt-br&card_width=450" width="49%" alt="Estatísticas públicas de Kaian Vasconcelos no GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaianvs&layout=compact&langs_count=8&custom_title=Linguagens&bg_color=0C002D&title_color=A181FF&text_color=F0F9FF&icon_color=38BDF8&border_color=6C3CFF&border_radius=12&locale=pt-br&card_width=450" width="49%" alt="Linguagens mais presentes nos repositórios públicos de Kaian Vasconcelos" />
+  <img src="https://streak-stats.demolab.com?user=kaianvs&locale=pt_BR&background=0C002D&border=6C3CFF&stroke=3E219E&ring=6C3CFF&fire=38BDF8&currStreakNum=F0F9FF&sideNums=F0F9FF&currStreakLabel=A181FF&sideLabels=A181FF&dates=94A3B8&border_radius=12&card_width=920" width="98.5%" alt="Sequência de contribuições de Kaian Vasconcelos no GitHub" />
+</p>
+
+<sub>As linguagens refletem o código dos repositórios públicos, não o nível de domínio de cada tecnologia.</sub>
+
+## Contribuições
+
+<!-- Gerado por .github/workflows/pacman.yml e publicado na branch output. -->
+<img src="https://raw.githubusercontent.com/kaianvs/kaianvs/output/pacman.svg" width="100%" alt="Pac-Man percorrendo as contribuições de Kaian Vasconcelos no GitHub" />
+
+## Vamos conversar
+
+Vamos trocar ideias sobre desenvolvimento, projetos e aprendizado.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kaian-vasconcelos-655700180/"><img src="https://img.shields.io/badge/LinkedIn-Kaian_Vasconcelos-0C002D?style=for-the-badge&labelColor=3E219E&logo=linkedin&logoColor=F0F9FF" alt="LinkedIn de Kaian Vasconcelos" /></a>
+  <a href="https://github.com/kaianvs?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_meus_projetos-0C002D?style=for-the-badge&labelColor=3E219E&logo=github&logoColor=F0F9FF" alt="Explorar meus repositórios" /></a>
+  <a href="https://www.instagram.com/okaianvs/"><img src="https://img.shields.io/badge/Instagram-%40okaianvs-0C002D?style=for-the-badge&labelColor=3E219E&logo=instagram&logoColor=F0F9FF" alt="Instagram @okaianvs" /></a>
+</p>
+
+<br />
+
+<img src="assets/jarvis-footer 1.svg" width="100%" alt="Construindo o próximo passo, uma linha de código por vez" />
