@@ -58,4 +58,6 @@ Vamos trocar ideias sobre desenvolvimento, projetos e aprendizado.
 
 <br />
 
+<img src="assets/frase-senna.svg" width="100%" alt="“No que diz respeito ao empenho, ao compromisso, ao esforço, à dedicação, não existe meio-termo. Ou você faz uma coisa bem-feita ou não faz.” — Ayrton Senna" />
+
 <img src="assets/jarvis-footer 1.svg" width="100%" alt="Construindo o próximo passo, uma linha de código por vez" />

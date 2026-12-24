@@ -1,0 +1,45 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t">
+<title id="t">Frase de Ayrton Senna</title>
+<style>
+text { font-family: "Fira Code", "JetBrains Mono", Consolas, Menlo, "DejaVu Sans Mono", monospace; text-anchor: middle; }
+.car { transform: translateX(530px); animation: drive 6s linear infinite; }
+.wheel { transform-box: fill-box; transform-origin: center; animation: spin .5s linear infinite; }
+.road { animation: road 1s linear infinite; }
+@keyframes drive { from { transform: translateX(-150px); } 85%, to { transform: translateX(1520px); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes road { to { stroke-dashoffset: -60; } }
+@media (prefers-reduced-motion: reduce) { .car, .wheel, .road { animation: none; } }
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#05010F"/><stop offset="1" stop-color="#170057"/></linearGradient>
+<linearGradient id="hi" x1="130" y1="0" x2="1070" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#A181FF"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#38BDF8" stroke-opacity=".07"/></pattern>
+<linearGradient id="trail" x1="-300" y1="0" x2="4" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#38BDF8" stop-opacity="0"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".8"/></linearGradient>
+<clipPath id="panel"><rect width="1200" height="340" rx="20"/></clipPath>
+</defs>
+<rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="20" fill="url(#grid)"/>
+<path d="M30 65V30H90M1110 30H1170V65M30 275V310H90M1110 310H1170V275" stroke="#6C3CFF" stroke-width="2"/>
+<text x="600" y="86" font-size="25" fill="#F0F9FF">“No que diz respeito ao empenho, ao compromisso, ao esforço,</text>
+<text x="600" y="122" font-size="25" fill="#F0F9FF">à dedicação, não existe meio-termo.</text>
+<text x="600" y="180" font-size="35" font-weight="700" fill="url(#hi)">Ou você faz uma coisa bem-feita ou não faz.”</text>
+<g clip-path="url(#panel)">
+<path d="M0 250H1200" stroke="#6C3CFF" stroke-width="2"/>
+<path class="road" d="M0 256H1200" stroke="#A181FF" stroke-opacity=".35" stroke-dasharray="30 30"/>
+<g class="car"><g transform="translate(0 249)">
+<path d="M-300 -9H4M-220 -17H4M-160 -25H2" stroke="url(#trail)" stroke-width="2"/>
+<path d="M2 -38H22V-33H2ZM8 -33L14 -16H20L15 -33Z" fill="#A181FF"/>
+<path d="M0 -40H4V-24H0Z" fill="#38BDF8"/>
+<path d="M12 -8L16 -20L42 -29L50 -36H56L60 -24H78L104 -17L138 -9V-5H14Z" fill="#6C3CFF"/>
+<path d="M44 -13L92 -14L136 -8V-5H40Z" fill="#3E219E"/>
+<path d="M16 -20L42 -29L48 -24L104 -17L138 -9L98 -14L44 -17Z" fill="#A181FF"/>
+<path d="M36 -4H112" stroke="#38BDF8" stroke-width="2"/>
+<path d="M60 -24A7 7 0 0 1 74 -24Z" fill="#FACC15"/><path d="M68 -28H73.500L74 -25H68Z" fill="#05010F"/>
+<path d="M58 -31Q70 -36 80 -24" stroke="#F0F9FF" stroke-width="2"/>
+<path d="M126 -3H150V-7L140 -9" stroke="#38BDF8" stroke-width="3" stroke-linejoin="round"/>
+<g transform="translate(25 -12)"><circle r="12" fill="#05010F" stroke="#94A3B8" stroke-width="1.5"/><g class="wheel"><circle r="7.0" fill="#3E219E" stroke="#38BDF8"/><path d="M0 -7.0V7.0M-7.0 0H7.0" stroke="#F0F9FF" stroke-width="1.5"/></g></g>
+<g transform="translate(117 -11)"><circle r="11" fill="#05010F" stroke="#94A3B8" stroke-width="1.5"/><g class="wheel"><circle r="6.4" fill="#3E219E" stroke="#38BDF8"/><path d="M0 -6.4V6.4M-6.4 0H6.4" stroke="#F0F9FF" stroke-width="1.5"/></g></g>
+</g></g>
+</g>
+<text x="600" y="292" font-size="20" letter-spacing="5" fill="#A181FF">AYRTON SENNA</text>
+</svg>
